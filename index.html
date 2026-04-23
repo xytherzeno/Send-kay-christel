@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Developer Villasan</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 150px;
+      background-color: #f5f5f5;
+    }
+
+    h1 {
+      font-size: 28px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+    }
+
+    #yesBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #ccc;
+      position: absolute;
+    }
+
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #333;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Pwede ko makipag close simo?</h1>
+
+<button id="yesBtn" onclick="yesClick()">YES</button>
+<button id="noBtn" onclick="moveNo()">NO</button>
+
+<p id="message">
+Kabalo ko gin pili mo ang yes, ikaw ah HAHAHAHA chat ta singganan para mag close ta
+</p>
+
+<script>
+function yesClick() {
+  document.getElementById("message").style.display = "block";
+}
+
+function moveNo() {
+  let btn = document.getElementById("noBtn");
+
+  let x = Math.random() * (window.innerWidth - 100);
+  let y = Math.random() * (window.innerHeight - 50);
+
+  btn.style.left = x + "px";
+  btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
